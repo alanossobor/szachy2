@@ -1,0 +1,8 @@
+/* base.css — reset, fixed (non-scrolling) screens, top bar, home */
+html,body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none}html{background:var(--bg)}[hidden]{display:none!important}
+body{position:fixed;inset:0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);background:var(--bg);color:var(--fg);font:15px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;-webkit-tap-highlight-color:transparent;touch-action:manipulation;-webkit-text-size-adjust:100%;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.mut{color:var(--mut)}.view{height:100%;max-width:560px;margin:0 auto;padding:0 8px;box-sizing:border-box}
+#v-game{display:flex;flex-direction:column;padding-bottom:calc(var(--bb) + 78px)}#v-analysis{overflow-y:auto;padding-bottom:calc(var(--bb) + 20px)}
+.top{flex:none;display:flex;align-items:center;height:48px}.top button{width:40px;height:40px;display:grid;place-items:center}.gap{width:40px}
+.ttl{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;font-size:15px;letter-spacing:.08em}
+.logo{width:30px;height:30px;border-radius:9px;background:var(--ac);display:grid;place-items:center}.logo svg{display:block;fill:#fff;stroke:none}

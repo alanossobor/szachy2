@@ -1,0 +1,2 @@
+/* theme.css — palette (change colours here) */
+:root{--bg:#2B2726;--fg:#D3D0C5;--mut:#8F8B83;--surf:#383332;--hi:#4A4342;--lt:#EEEED2;--dk:#769656;--ac:#DE3C4B;--ok:#769656;--wa:#d9a02b;--bad:#DE3C4B;--pw:#ECE8DC;--pws:#2B2726;--pb:#3E3836;--pbs:#161312;color-scheme:dark;box-sizing:border-box;--bb:calc(env(safe-area-inset-bottom,0px)*.45 + 4px)}

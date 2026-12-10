@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chess</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Chess"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#2B2726">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/board.css">
+<link rel="stylesheet" href="css/controls.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/a11y.css">
+</head><body>
+<main class="view" id="v-home">
+ <header class="top"><div class="ttl"><span class="logo"><svg width="15" height="24" aria-hidden="true"><use href="#pc-p"/></svg></span><b>CHESS_BY_ALAN</b></div></header>
+ <div id="wel"></div>
+ <div class="car"><button class="chv" id="bl" aria-label="Previous bot" data-ic="chl"></button><div class="bt" id="bt"></div><button class="chv" id="br" aria-label="Next bot" data-ic="chr"></button></div>
+ <section class="pgm"><h3>PAST GAMES</h3><div id="pgl"></div></section>
+</main>
+<main class="view" id="v-stats" hidden></main>
+<main class="view" id="v-learn" hidden></main>
+<main class="view" id="v-more" hidden></main>
+<main class="view" id="v-game" hidden>
+ <header class="top"><button id="back" aria-label="Back" data-ic="back"></button><div class="ttl"><span class="logo"><svg width="15" height="24" aria-hidden="true"><use href="#pc-p"/></svg></span><b>CHESS_BY_ALAN</b></div><span class="gap"></span></header>
+ <div class="mid">
+ <div class="pl" id="orow"><div class="av" data-ic="bot"></div><div class="nm" id="on">Computer</div></div>
+ <div class="bw"><div id="b"></div><svg id="ar" viewBox="0 0 8 8"></svg></div>
+ <div class="pl me"><div class="av" data-ic="user"></div><div class="nm" id="un">You</div><div class="clk" id="uclk">10:00</div></div>
+ </div>
+ <div class="ml"><button class="chv" id="ml0" aria-label="Scroll left" data-ic="chl"></button><div id="mc"></div><button class="chv" id="ml1" aria-label="Scroll right" data-ic="chr"></button></div>
+ <div id="st"></div>
+</main>
+<main class="view" id="v-analysis" hidden>
+ <header class="top"><button id="anb" aria-label="Back" data-ic="back"></button><div class="ttl"><b>ANALYSIS</b></div><span class="gap"></span></header>
+ <div id="an"></div>
+</main>
+<nav class="bar" id="nav"><i id="pill"></i><button class="bi on" data-v="home"><span data-ic="home"></span>HOME</button><button class="bi" data-v="stats"><span data-ic="stats"></span>STATS</button><button class="bi" data-v="learn"><span data-ic="learn"></span>LEARN</button><button class="bi" data-v="more"><span data-ic="more"></span>MORE</button></nav>
+<div class="bar" id="abar" hidden><button class="bi" id="tb"><span data-ic="undo"></span>UNDO</button><button class="bi" id="abn"><span data-ic="analysis"></span>ANALYSIS</button><button class="bi" id="hn"><span data-ic="clue"></span>CLUE</button><button class="bi" id="rs"><span data-ic="resign"></span>RESIGN</button></div>
+<div id="hello" hidden><div class="hb"><h2>Welcome!</h2><p class="mut">What should we call you?</p><input id="hin" maxlength="16" placeholder="Username" autocomplete="off" autocapitalize="words"><button id="hgo">Continue</button></div></div>
+<div id="legacy" hidden><div id="bv"></div><div id="mr"></div><div id="cb"></div><div id="pg"></div><select id="lv"><option value="1">≈400 · beginner</option><option value="2">≈600</option><option value="3">≈800</option><option value="4" selected>≈1000 · intermediate</option><option value="5">≈1200</option><option value="6">≈1400</option><option value="7">≈1500 · engine max</option></select><select id="cl"><option value="w">White</option><option value="b">Black</option></select></div>
+<script src="js/core.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/board.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/coach.js"></script>
+<script src="js/game.js"></script>
+<script src="js/settings.js"></script>
+<script src="js/home.js"></script>
+<script src="js/analysis.js"></script>
+<script src="js/start.js"></script>
+</body></html>
